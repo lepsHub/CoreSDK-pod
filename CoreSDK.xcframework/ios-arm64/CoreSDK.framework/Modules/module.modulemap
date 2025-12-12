@@ -1,0 +1,4 @@
+framework module CoreSDK {
+  header "CoreSDK-Swift.h"
+  requires objc
+}
