@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = 'LEPSCoreSDK'
-  spec.version = '0.0.5-BETA.4'
+  spec.version = '78.2.4'
   spec.summary      = 'CoreSDK'
   spec.description  = 'CoreSDK description'
   spec.homepage = 'https://github.com/lepsHub/CoreSDK-pod'
